@@ -30,6 +30,11 @@ Run Python commands with `python3`; on Windows, `python` also works.
 
 - Do not create or update task lists for routine problem-solving requests.
 
+## Input And Output
+
+- Problem statements may ask for file input and output (for example `freopen`, `xxx.in` / `xxx.out`). That is a requirement of the original problem source, not of the judge on this platform.
+- Always write solutions that read from standard input and write to standard output, with no file redirection.
+
 ## General Code Format
 
 - Do not include blank lines or comments in source code.
