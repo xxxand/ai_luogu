@@ -46,6 +46,7 @@ def main():
     pid = problem["pid"]
     content = problem.get("contenu") or {}
     name = content.get("name", "")
+    background = (content.get("background") or "").strip()
     desc = (content.get("description") or "").strip()
     format_in = (content.get("formatI") or "").strip()
     format_out = (content.get("formatO") or "").strip()
@@ -64,6 +65,8 @@ def main():
         if memory_limit:
             parts.append(f"内存限制：{memory_limit / 1024:.2f}MB")
         md += ["", " ".join(parts)]
+    if background:
+        md += ["", "## 题目背景", "", background]
     md += ["", "## 题目描述", "", desc, "", "## 输入格式", "", format_in, "", "## 输出格式", "", format_out]
     for i, (input_data, output_data) in enumerate(samples, 1):
         md += ["", f"## 样例输入 {i}", "", "```", input_data.rstrip(), "```", "", f"## 样例输出 {i}", "", "```", output_data.rstrip(), "```"]
