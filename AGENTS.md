@@ -89,4 +89,9 @@ g++ -std=c++23 -O2 -Wall -fno-asm <file>.cpp -o <file>.exe
 P*
 B*
 [0-9]*.txt
+__pycache__/
+*.zip
+*.in
+*.out
+*.ans
 ```
