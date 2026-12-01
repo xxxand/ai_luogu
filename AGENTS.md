@@ -10,6 +10,7 @@ Run Python commands with `python3`; on Windows, `python` also works.
 
 - When the user asks to solve a problem (for example, "solve P1024"), run `python3 luogu_spider.py <pid>` (for example, `python3 luogu_spider.py P1024`) to generate the corresponding `<pid>.md` file.
 - Base the solution on the problem statement and samples in `<pid>.md`, then verify it against those samples.
+- If the statement references additional samples in an official ZIP attachment, run `curl -q -fLsS --max-redirs 5 --max-time 60 -o "<pid>-samples.zip" "<sample-attachment-url>"` (use `curl.exe` in Windows PowerShell). Use the referenced sample input and expected-output files from the archive to verify the solution alongside the inline samples.
 
 ## Getting Training Lists
 
